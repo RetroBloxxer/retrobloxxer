@@ -2,11 +2,6 @@
 
 im RetroBloxxer, formerly JadiPlayz
 
-im 13 years old and i do stuff
+13 year old lonely kid who's mental status is broken
 
-heres like everything i do
-- YouTube
-- UI Designer on Roblox Catweb (catweb is a website creation game in roblox)
-- blabıawıa
-
-well thanks for reading :D
+and wants to die (if you will understand, which you definetly will)
